@@ -1,0 +1,32 @@
+cells:
+  - name: AF-CELL-01
+    role: assembly
+    objective: pick and place
+    firmware: v2.3.1
+    vehicle_type: UR3 robot arm
+    sim: false
+    location: Sheffield
+
+  - name: AF-CELL-02
+    role: machine tending
+    objective: precision insertion
+    firmware: KSS 8.3
+    vehicle_type: KUKA KR10
+    sim: false
+    location: Sheffield
+
+  - name: AF-CELL-03
+    role: inspection
+    objective: screwdriving
+    firmware: v2.4.0
+    vehicle_type: UR3e robot arm
+    sim: false
+    location: Coventry
+
+  - name: AF-SIM-01
+    role: digital twin
+    objective: pick and place
+    firmware: Isaac Sim 4.5
+    vehicle_type: UR5 robot arm
+    sim: true
+    location: virtual cell
